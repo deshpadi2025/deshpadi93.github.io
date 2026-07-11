@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/deshpadi93.github.io/static/css/main.f89a36da.css",
+    "main.js": "/deshpadi93.github.io/static/js/main.5e425f44.js",
+    "static/css/64.bba8fa55.chunk.css": "/deshpadi93.github.io/static/css/64.bba8fa55.chunk.css",
+    "static/js/64.56dc6704.chunk.js": "/deshpadi93.github.io/static/js/64.56dc6704.chunk.js",
+    "static/css/769.b3cbb36b.chunk.css": "/deshpadi93.github.io/static/css/769.b3cbb36b.chunk.css",
+    "static/js/769.bda0d7b7.chunk.js": "/deshpadi93.github.io/static/js/769.bda0d7b7.chunk.js",
+    "static/media/Montserrat-Regular.ttf": "/deshpadi93.github.io/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
+    "static/media/Agustina.woff": "/deshpadi93.github.io/static/media/Agustina.eb0c59dda4cc308cba96.woff",
+    "static/media/fevicon.png": "/deshpadi93.github.io/static/media/fevicon.abfbb3060aeaed50acf2.png",
+    "static/media/manOnTable.svg": "/deshpadi93.github.io/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
+    "static/media/prosourceLogo.png": "/deshpadi93.github.io/static/media/prosourceLogo.9926afda780608f91457.png",
+    "static/media/E2.png": "/deshpadi93.github.io/static/media/E2.4c2faaeef8fa528e4ecb.png",
+    "static/media/zsccLogo.png": "/deshpadi93.github.io/static/media/zsccLogo.88fd0d5278f23f80b80f.png",
+    "static/media/i2.png": "/deshpadi93.github.io/static/media/i2.9217370bb6f3e2bba86c.png",
+    "static/media/contactMailDark.svg": "/deshpadi93.github.io/static/media/contactMailDark.1db650d351729a0f17b4e3104e6a7b7a.svg",
+    "static/media/developerActivity.svg": "/deshpadi93.github.io/static/media/developerActivity.2c0445cae86f4243433a2f5a22b2c031.svg",
+    "static/media/awsLogo.png": "/deshpadi93.github.io/static/media/awsLogo.424cb44e758900300dd6.png",
+    "static/media/o2.png": "/deshpadi93.github.io/static/media/o2.4327c6e36a95fe0c903c.png",
+    "static/media/prod.png": "/deshpadi93.github.io/static/media/prod.c343f426eb9856806e1b.png",
+    "static/media/migrationLogo.png": "/deshpadi93.github.io/static/media/migrationLogo.ffa985a27bc5b9f1f608.png",
+    "static/media/hcl.png": "/deshpadi93.github.io/static/media/hcl.7d68335badecd79b8ca0.png",
+    "static/media/skill.svg": "/deshpadi93.github.io/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
+    "static/media/resume.pdf": "/deshpadi93.github.io/static/media/resume.f0f733dd3cd732b39262.pdf",
+    "index.html": "/deshpadi93.github.io/index.html",
+    "static/media/talksCardBack.svg": "/deshpadi93.github.io/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
+    "main.f89a36da.css.map": "/deshpadi93.github.io/static/css/main.f89a36da.css.map",
+    "main.5e425f44.js.map": "/deshpadi93.github.io/static/js/main.5e425f44.js.map",
+    "64.bba8fa55.chunk.css.map": "/deshpadi93.github.io/static/css/64.bba8fa55.chunk.css.map",
+    "64.56dc6704.chunk.js.map": "/deshpadi93.github.io/static/js/64.56dc6704.chunk.js.map",
+    "769.b3cbb36b.chunk.css.map": "/deshpadi93.github.io/static/css/769.b3cbb36b.chunk.css.map",
+    "769.bda0d7b7.chunk.js.map": "/deshpadi93.github.io/static/js/769.bda0d7b7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f89a36da.css",
+    "static/js/main.5e425f44.js"
+  ]
+}
